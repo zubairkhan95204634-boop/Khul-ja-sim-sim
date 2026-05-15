@@ -1,0 +1,140 @@
+{
+  "tickets": {
+    "1503044922863783936": {
+      "id": 1,
+      "channel_id": 1503044922863783936,
+      "user_id": 910082368969269279,
+      "category": "billing",
+      "reason": "Rank Renewal",
+      "status": "closed",
+      "claimed_by": 910082368969269279,
+      "opened_at": "2026-05-10T14:43:55.022812",
+      "last_activity": "2026-05-10T14:44:14.113979",
+      "closed_by": 910082368969269279,
+      "closed_at": "2026-05-10T14:44:24.136911"
+    },
+    "1503057257414393877": {
+      "id": 2,
+      "channel_id": 1503057257414393877,
+      "user_id": 904796573601529876,
+      "category": "report",
+      "reason": "Hacking tips",
+      "status": "closed",
+      "claimed_by": null,
+      "opened_at": "2026-05-10T15:32:55.897370",
+      "last_activity": "2026-05-10T15:32:55.897376",
+      "closed_by": 904796573601529876,
+      "closed_at": "2026-05-10T15:33:58.243868"
+    },
+    "1503448494252495020": {
+      "id": 3,
+      "channel_id": 1503448494252495020,
+      "user_id": 910082368969269279,
+      "category": "general",
+      "reason": "Any staff online",
+      "status": "open",
+      "claimed_by": null,
+      "opened_at": "2026-05-11T17:27:34.673019",
+      "last_activity": "2026-05-11T17:28:08.114373"
+    }
+  },
+  "counter": 3,
+  "user_tickets": {
+    "910082368969269279": [
+      1503044922863783936,
+      1503448494252495020
+    ],
+    "904796573601529876": [
+      1503057257414393877
+    ]
+  },
+  "settings": {},
+  "giveaways": {
+    "1503053171893866577": {
+      "prize": "1m",
+      "winners": 1,
+      "winners_all": false,
+      "end_ts": 1778426260.85067,
+      "host_id": 910082368969269279,
+      "guild_id": 910083802573991988,
+      "channel_id": 910083803081478155,
+      "entries": [
+        910082368969269279
+      ],
+      "ended": true,
+      "requirement": null,
+      "winner_ids": [
+        910082368969269279
+      ],
+      "message_id": 1503053171893866577
+    },
+    "1503368566773125171": {
+      "prize": "1m game money",
+      "winners": 1,
+      "winners_all": false,
+      "end_ts": 1778501456.981421,
+      "host_id": 904796573601529876,
+      "guild_id": 905666024353988609,
+      "channel_id": 1438437591253778463,
+      "entries": [
+        904796573601529876
+      ],
+      "ended": true,
+      "requirement": null,
+      "winner_ids": [
+        904796573601529876
+      ],
+      "message_id": 1503368566773125171
+    }
+  },
+  "polls": {
+    "1503055353779195976": {
+      "question": "Testing",
+      "options": [
+        "Yes",
+        "No",
+        "Probably"
+      ],
+      "votes": {
+        "0": [
+          910082368969269279
+        ],
+        "1": [],
+        "2": []
+      },
+      "host_id": 910082368969269279,
+      "host_name": "flamyxxd",
+      "anonymous": false,
+      "yesno": false,
+      "ended": false,
+      "guild_id": 910083802573991988,
+      "channel_id": 910083803081478155,
+      "created_at": "2026-05-10T15:25:21.105675",
+      "message_id": 1503055353779195976
+    }
+  },
+  "ratings": [
+    {
+      "ticket_id": 2,
+      "guild_id": 905666024353988609,
+      "stars": 5,
+      "rated_at": "2026-05-10T15:34:06.022010"
+    }
+  ],
+  "logging": {
+    "905666024353988609": {
+      "channel_id": 1443938977286455428,
+      "enabled": true,
+      "categories": {
+        "messages": true,
+        "members": true,
+        "moderation": true,
+        "channels": true,
+        "roles": true,
+        "voice": true,
+        "server": true
+      },
+      "ignored_channels": []
+    }
+  }
+}

@@ -1,0 +1,9 @@
+Add a comprehensive server logging system to track various events
+
+Adds a new `logging_cog.py` module to the bot, registers it in `bot.py`, and integrates logging command help into `admin.py`.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: d9d66ad6-36df-4ce7-a318-a14626c37f51
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: 001a19da-d437-4007-a158-a49e2b827cb1
+Replit-Helium-Checkpoint-Created: true
